@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="48" viewBox="0 0 151 48" role="img" aria-labelledby="t">
+<title id="t">Email me</title>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><linearGradient id="bacc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a7ea4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect x=".75" y=".75" width="149.5" height="46.5" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><rect x="20" y="16" width="22" height="16" rx="3" fill="none" stroke="#0a7ea4" stroke-width="2"/><path d="M21 18 L31 26 L41 18" fill="none" stroke="#0a7ea4" stroke-width="2" stroke-linejoin="round"/>
+<text x="54" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Email me</text>
+</svg>

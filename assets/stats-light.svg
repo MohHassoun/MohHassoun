@@ -1,31 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t">
-<title id="t">Highlights: 97.17% test accuracy on SentinelAI; 12,397 security records in the ODOSIAN knowledge base; 3rd of 114 teams at IEEE AI Model Hackathon 1.0; 313 people taught across 64 sessions</title>
+<title id="t">Highlights: 97.17% Test accuracy (SentinelAI · 600 held-out videos); 12,397 Security records (ODOSIAN knowledge base); 0.800 Precision at 1 (ODOSIAN hybrid retrieval); 313 People taught (64 sessions · Ruwwad Al-Tanmia)</title>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
 <g transform="translate(0.0,0)">
 <rect x=".5" y=".5" width="284.0" height="149" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
 <rect x="24" y="22" width="28" height="4" rx="2" fill="#0a7ea4"/>
-<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#0a7ea4">97.17%</text>
-<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Test accuracy</text>
-<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">SentinelAI · 600 held-out videos</text>
+<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#0a7ea4">97.17%</text>
+<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Test accuracy</text>
+<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#59636e">SentinelAI · 600 held-out videos</text>
 </g>
 <g transform="translate(305.0,0)">
 <rect x=".5" y=".5" width="284.0" height="149" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
 <rect x="24" y="22" width="28" height="4" rx="2" fill="#7c3aed"/>
-<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#7c3aed">12,397</text>
-<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Security records</text>
-<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">ODOSIAN knowledge base</text>
+<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7c3aed">12,397</text>
+<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Security records</text>
+<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#59636e">ODOSIAN knowledge base</text>
 </g>
 <g transform="translate(610.0,0)">
 <rect x=".5" y=".5" width="284.0" height="149" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
 <rect x="24" y="22" width="28" height="4" rx="2" fill="#0a7ea4"/>
-<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#0a7ea4">3rd / 114</text>
-<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Teams nationwide</text>
-<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">IEEE AI Model Hackathon 1.0</text>
+<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#0a7ea4">0.800</text>
+<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Precision at 1</text>
+<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#59636e">ODOSIAN hybrid retrieval</text>
 </g>
 <g transform="translate(915.0,0)">
 <rect x=".5" y=".5" width="284.0" height="149" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
 <rect x="24" y="22" width="28" height="4" rx="2" fill="#7c3aed"/>
-<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#7c3aed">313</text>
-<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">People taught</text>
-<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">64 sessions · Ruwwad Al-Tanmia</text>
+<text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7c3aed">313</text>
+<text x="24" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">People taught</text>
+<text x="24" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#59636e">64 sessions · Ruwwad Al-Tanmia</text>
 </g>
 </svg>
