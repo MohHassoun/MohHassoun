@@ -12,6 +12,8 @@
 
 <a href="https://github.com/MohHassoun/odosian-ai-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-odosian-dark.svg"><img alt="ODOSIAN Shield AI engine: 8-stage grounded pipeline. P@1 0.800, MRR 0.820, NDCG@10 0.649, grounded in 12,397 evidence records" src="assets/cover-odosian-light.svg" width="100%"></picture></a>
 
+<p align="center"><sub>I built the AI engine · the web platform that calls it is by my teammate <a href="https://github.com/MohdAlkafaween">MohdAlkafaween</a> · <a href="https://github.com/MohdAlkafaween/odosian">Full platform</a> · <a href="https://github.com/MohHassoun/odosian-stack">Deployment</a></sub></p>
+
 <details>
 <summary><b>How the engine works</b></summary>
 <br>
@@ -31,8 +33,6 @@ flowchart LR
 
 </details>
 
-<p align="center"><sub>I built the AI engine · the web platform that calls it is by my teammate <a href="https://github.com/MohdAlkafaween">MohdAlkafaween</a> · <a href="https://github.com/MohdAlkafaween/odosian">Full platform</a> · <a href="https://github.com/MohHassoun/odosian-stack">Deployment</a></sub></p>
-
 <br>
 
 <a href="https://github.com/MohHassoun/SentinelAI-Violence-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-sentinel-dark.svg"><img alt="SentinelAI: 20-frame clips through EfficientNetB0 and a Bi-LSTM; alert above P 0.70. EfficientNetB0 97.17% vs MobileNetV2 95.17% and ResNet50 78.17%; F1 0.97 on 600 test videos" src="assets/cover-sentinel-light.svg" width="100%"></picture></a>
@@ -40,8 +40,7 @@ flowchart LR
 <br>
 
 <p align="center">
-<a href="https://github.com/MohHassoun/odosian-ai-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-engine-dark.svg"><img alt="ODOSIAN AI engine API streaming its eight stage events, then a validated result; uncited claims are refused with HTTP 422" src="assets/cover-engine-light.svg" width="49%"></picture></a>
-<a href="https://le3bahwetqalbatjad.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-le3bah-dark.svg"><img alt="Game Turned Real: live Arabic awareness website, 378 teens in 12 locations" src="assets/cover-le3bah-light.svg" width="49%"></picture></a>
+<a href="https://github.com/MohHassoun/odosian-ai-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-engine-dark.svg"><img alt="ODOSIAN AI engine API streaming its eight stage events, then a validated result; uncited claims are refused with HTTP 422" src="assets/cover-engine-light.svg" width="49.9%"></picture></a><a href="https://le3bahwetqalbatjad.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-le3bah-dark.svg"><img alt="Game Turned Real: live Arabic awareness website, 378 teens in 12 locations" src="assets/cover-le3bah-light.svg" width="49.9%"></picture></a>
 </p>
 
 ## 🛠️ Tech stack
@@ -55,8 +54,6 @@ flowchart LR
 ## 🧭 Journey
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img alt="Journey from 2023 to 2026: CS degree, volunteering, IEEE hackathon, SentinelAI, HTU certificates, ODOSIAN Shield, graduation, TOT" src="assets/timeline-light.svg" width="100%"></picture>
-
-<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img alt="Let's build AI you can trust. Open to AI engineering roles, remote or relocation." src="assets/footer-light.svg" width="100%"></picture>
 
