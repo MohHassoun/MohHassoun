@@ -1,17 +1,23 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Mohamed Hassouna, AI Engineer: LLMs, RAG and Deep Learning" src="assets/banner-light.svg" width="100%">
+</picture>
+
 <div align="center">
 
-# Mohamed Hassouna
-
-**AI Engineer · LLMs, RAG & Deep Learning**
-
 I build AI systems whose answers can be traced back to evidence, and that refuse when they can't.
-
-📍 Tafila, Jordan · Open to remote work and relocation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohhassouna-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohhassouna)
 [![Email](https://img.shields.io/badge/Email-mohamad.hassouna%40outlook.com-0078D4?logo=microsoftoutlook&logoColor=white)](mailto:mohamad.hassouna@outlook.com)
 
 </div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="Highlights: 97.17% test accuracy on SentinelAI; 12,397 security records; 3rd of 114 teams at IEEE AI Model Hackathon 1.0; 313 people taught" src="assets/stats-light.svg" width="100%">
+</picture>
 
 ---
 
@@ -35,26 +41,51 @@ An AI reasoning engine for detection engineering. It analyzes, enhances and gene
 - A verification layer of **six deterministic checkers**: no fabricated security identifier across 66 verified claims
 - FastAPI microservice with typed Pydantic contracts; deterministic stages run in **27 ms**
 
+```mermaid
+flowchart LR
+    R["Detection rule<br/>Elastic · Sigma"] --> H["Hybrid retrieval<br/>BM25 + knowledge graph"]
+    K[("12,397 records<br/>ATT&CK · Sigma · ECS · LOLBAS")] --> H
+    H --> C["Context package"]
+    C --> L["LLM<br/>analyze · enhance · generate"]
+    L --> V{"6 deterministic<br/>checkers"}
+    V -->|verified| A["✅ Answer + evidence"]
+    V -->|not verified| X["⛔ Refuse"]
+```
+
 `Python` `FastAPI` `Pydantic` `GraphRAG` `Gemini / OpenAI / Anthropic APIs`
 Related: [odosian](https://github.com/MohHassoun/odosian) (web app) · [odosian-stack](https://github.com/MohHassoun/odosian-stack) (Kubernetes + Elastic SIEM deployment) · [kubevision](https://github.com/MohHassoun/kubevision) (live cluster viewer)
 
-### 🎥 [SentinelAI, Violence Detection in Video](https://github.com/MohHassoun/SentinelAI-Violence-Detection)
-Detects violence in video clips by reading what is in each frame and how it moves across frames.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- EfficientNetB0 + Bidirectional LSTM, chosen after benchmarking ResNet50 (78%) and MobileNetV2 (95%)
-- **97.17% test accuracy** (583 of 600 held-out videos), 0.97 precision, recall and F1
-- Cut training memory in half with mixed precision and lazy loading, then trained across two T4 GPUs
+### 🎥 [SentinelAI](https://github.com/MohHassoun/SentinelAI-Violence-Detection)
+**Violence detection in video**
+
+EfficientNetB0 reads each frame; a Bidirectional LSTM reads how it moves. Picked after benchmarking ResNet50 (78%) and MobileNetV2 (95%).
+
+- **97.17% test accuracy** · 0.97 F1 on 600 held-out videos
+- Half the training memory via mixed precision and lazy loading
 - Flask dashboard with instant **Telegram alerts**
 
 `TensorFlow` `Keras` `OpenCV` `Flask`
 
-### 🌐 [Ruwwad Al-Tanmia Websites](https://github.com/MohHassoun/ruwwad-tafila)
-Two bilingual Arabic (RTL) production websites, built and deployed solo, then handed to non-technical staff to run.
+</td>
+<td width="50%" valign="top">
 
-- Next.js and TypeScript, deployed on Netlify
+### 🌐 [Ruwwad Al-Tanmia Websites](https://github.com/MohHassoun/ruwwad-tafila)
+**Two bilingual Arabic (RTL) production sites, built solo**
+
+Designed, built and deployed end to end, then handed over to non-technical staff who update them without touching code.
+
+- Next.js + TypeScript, deployed on Netlify
 - Google Apps Script pipeline that collects form responses with no manual data entry
 
 `Next.js` `TypeScript` `Tailwind CSS` `Netlify`
+
+</td>
+</tr>
+</table>
 
 ---
 
