@@ -47,9 +47,9 @@ flowchart LR
 
 ## 🏆 Achievements
 
-<a href="https://www.credential.net/profile/mohamedhasssouna/wallet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img alt="Recognition: 3rd of 114 teams and best sentiment analysis solution at IEEE AI Model Hackathon 1.0; 64 sessions taught; 4 certifications" src="assets/recognition-light.svg" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-0-dark.svg"><img alt="3rd of 114 teams at IEEE AI Model Hackathon 1.0" src="assets/ach-0-light.svg" width="33.33%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-1-dark.svg"><img alt="Best solution, Sentiment Analysis Challenge" src="assets/ach-1-light.svg" width="33.33%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ach-2-dark.svg"><img alt="64 sessions taught to 313 people" src="assets/ach-2-light.svg" width="33.33%"></picture>
 
-<p align="center"><a href="https://www.credential.net/profile/mohamedhasssouna/wallet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-certs-dark.svg"><img alt="View my certificates" src="assets/btn-certs-light.svg" width="33.33%"></picture></a></p>
+<a href="https://www.credential.net/profile/mohamedhasssouna/wallet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wallet-dark.svg"><img alt="Credentials wallet: 10 verified credentials. Open the wallet on Credential.net" src="assets/wallet-light.svg" width="100%"></picture></a>
 
 ## 🧭 Journey
 
