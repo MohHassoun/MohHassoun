@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="76" viewBox="0 0 400 76" role="img" aria-labelledby="t">
-<title id="t">Browse projects</title>
+<title id="t">Browse my projects</title>
 <style>
 .tw { animation: tw 4s ease-in-out infinite; } .tw1 { animation-delay: -1s; animation-duration: 3.2s; }
 .tw2 { animation-delay: -2.2s; animation-duration: 5s; } .tw3 { animation-delay: -3.1s; animation-duration: 4.4s; }
@@ -16,6 +16,6 @@
 <ellipse cx="335" cy="14" rx="132" ry="57" fill="url(#bt2n1)"/>
 <ellipse cx="39" cy="72" rx="117" ry="53" fill="url(#bt2n2)"/>
 <ellipse cx="214" cy="42" rx="86" ry="34" fill="url(#bt2n3)"/><g class="tw tw2"><circle cx="328.8" cy="61.6" r="4.8" fill="#7c3aed" opacity=".16"/><path d="M328.8 56.6 L329.5 61.6 L328.8 66.7 L328.1 61.6 Z M323.8 61.6 L328.8 61.0 L333.9 61.6 L328.8 62.3 Z" fill="#5b6f8c" opacity="0.75"/><circle cx="328.8" cy="61.6" r="1.5" fill="#5b6f8c"/></g><circle cx="222.3" cy="28.2" r="0.54" fill="#8fa3bd" opacity="0.36"/><g><circle cx="311.0" cy="36.0" r="4.8" fill="#7c3aed" opacity=".16"/><path d="M311.0 30.8 L311.7 36.0 L311.0 41.1 L310.3 36.0 Z M305.9 36.0 L311.0 35.3 L316.2 36.0 L311.0 36.6 Z" fill="#5b6f8c" opacity="0.75"/><circle cx="311.0" cy="36.0" r="1.5" fill="#5b6f8c"/></g><circle class="tw tw0" cx="215.1" cy="65.3" r="0.47" fill="#8fa3bd" opacity="0.44"/><g><circle cx="202.3" cy="21.9" r="5.6" fill="#7c3aed" opacity=".16"/><path d="M202.3 16.0 L203.1 21.9 L202.3 27.9 L201.5 21.9 Z M196.4 21.9 L202.3 21.1 L208.2 21.9 L202.3 22.7 Z" fill="#5b6f8c" opacity="0.75"/><circle cx="202.3" cy="21.9" r="1.7" fill="#5b6f8c"/></g><circle cx="184.3" cy="25.9" r="0.78" fill="#8fa3bd" opacity="0.36"/></g></g><rect x="11.2" y="0.5" width="388.3" height="75" rx="16" fill="none" stroke="#d0d7de"/>
-<g transform="translate(93.2 23.0) scale(1.4)"><rect x="0" y="0" width="9" height="9" rx="2" fill="#0a7ea4" opacity="1"/><rect x="11" y="0" width="9" height="9" rx="2" fill="#0a7ea4" opacity="0.6"/><rect x="0" y="11" width="9" height="9" rx="2" fill="#0a7ea4" opacity="0.6"/><rect x="11" y="11" width="9" height="9" rx="2" fill="#0a7ea4" opacity="1"/></g>
-<text x="139.2" y="46.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Browse projects</text>
+<g transform="translate(75.4 23.0) scale(1.4)"><rect x="0" y="0" width="9" height="9" rx="2" fill="#0a7ea4" opacity="1"/><rect x="11" y="0" width="9" height="9" rx="2" fill="#0a7ea4" opacity="0.6"/><rect x="0" y="11" width="9" height="9" rx="2" fill="#0a7ea4" opacity="0.6"/><rect x="11" y="11" width="9" height="9" rx="2" fill="#0a7ea4" opacity="1"/></g>
+<text x="121.4" y="46.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Browse my projects</text>
 </svg>
