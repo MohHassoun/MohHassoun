@@ -47,7 +47,9 @@ flowchart LR
 
 ## 🏆 Achievements
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img alt="Recognition: 3rd of 114 teams and best sentiment analysis solution at IEEE AI Model Hackathon 1.0; 64 sessions taught; 4 certifications" src="assets/recognition-light.svg" width="100%"></picture>
+<a href="https://www.credential.net/profile/mohamedhasssouna/wallet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img alt="Recognition: 3rd of 114 teams and best sentiment analysis solution at IEEE AI Model Hackathon 1.0; 64 sessions taught; 4 certifications" src="assets/recognition-light.svg" width="100%"></picture></a>
+
+<p align="center"><a href="https://www.credential.net/profile/mohamedhasssouna/wallet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-certs-dark.svg"><img alt="View my certificates" src="assets/btn-certs-light.svg" width="33.33%"></picture></a></p>
 
 ## 🧭 Journey
 
